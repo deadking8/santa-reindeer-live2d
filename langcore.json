@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "name": {
+    "zh-CN": "圣诞驯鹿少女 Live2D 角色包",
+    "en": "Christmas Reindeer Girl Live2D Pack"
+  },
+  "description": "39-part ultra-HD WebGL2 Live2D character pack for LangCore Live2D Studio.",
+  "author": "deadking8",
+  "license": "CC-BY-NC-ND-4.0",
+  "characters": [
+    {
+      "id": "santa-reindeer",
+      "pack": "characters/santa-reindeer/pack.json"
+    }
+  ]
+}

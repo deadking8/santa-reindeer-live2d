@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "santa-reindeer",
+  "order": 100,
+  "accent": "#C93B4B",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "parts/avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "icon"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.14,
+      "offsetY": 8
+    }
+  },
+  "license": "CC-BY-NC-ND-4.0",
+  "i18n": {
+    "zh-CN": {
+      "name": "圣诞驯鹿少女",
+      "studioTitle": "圣诞驯鹿少女 Live2D Studio",
+      "tagline": "39 层超清商业级拆件 · 7层果冻眼 · 5层AIUEO口型",
+      "featureHint": "Google Flow Nano Banana 3 原生 RGBA + SIFT 亚像素配准，全套眼动/眨眼/口型/胸部与发丝物理",
+      "keywords": "christmas santa reindeer girl live2d 圣诞 驯鹿 少女"
+    },
+    "en": {
+      "name": "Christmas Reindeer Girl",
+      "studioTitle": "Christmas Reindeer Girl Live2D Studio",
+      "tagline": "39-part HD Live2D rig with 7-layer jelly eyes & AIUEO mouth",
+      "featureHint": "Native RGBA Google Flow extraction + SIFT registration, gaze, blink, lip-sync & physics",
+      "keywords": "christmas santa reindeer girl live2d"
+    }
+  }
+}
