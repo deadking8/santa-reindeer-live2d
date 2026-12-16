@@ -48,41 +48,18 @@
   },
   "parts": [
     {
-      "id": "waist_ribbon_bag",
-      "name": "Santa Gift Bag & Plush",
-      "nameZh": "圣诞红礼袋与驯鹿玩偶",
-      "group": "accessory",
-      "zIndex": 0,
-      "pivot": [
-        404,
-        352
-      ],
-      "meshCols": 14,
-      "meshRows": 16,
-      "src": "parts/waist_ribbon_bag.png",
-      "bounds": {
-        "x": 168,
-        "y": 220,
-        "w": 360,
-        "h": 668
-      },
-      "visible": true,
-      "opacity": 1,
-      "physicsScale": 0.3
-    },
-    {
-      "id": "headdress_back_bow",
+      "id": "prop_hat_back_bow",
       "name": "Hat Back Ribbon Bow",
       "nameZh": "圣诞帽后蝴蝶结",
       "group": "accessory",
-      "zIndex": 1,
+      "zIndex": 0,
       "pivot": [
-        624,
-        172
+        519.0,
+        266.0
       ],
       "meshCols": 8,
       "meshRows": 8,
-      "src": "parts/headdress_back_bow.png",
+      "src": "parts/prop_hat_back_bow.png",
       "bounds": {
         "x": 636,
         "y": 176,
@@ -91,17 +68,18 @@
       },
       "visible": true,
       "opacity": 1,
-      "physicsScale": 0.75
+      "attach": "head",
+      "physicsScale": 0.1
     },
     {
       "id": "back_hair",
       "name": "Back Blonde Hair",
       "nameZh": "金色后发（摆锤物理）",
       "group": "hair",
-      "zIndex": 2,
+      "zIndex": 1,
       "pivot": [
-        524,
-        157
+        519,
+        167
       ],
       "meshCols": 16,
       "meshRows": 16,
@@ -114,14 +92,14 @@
       },
       "visible": true,
       "opacity": 1,
-      "physicsScale": 1.0
+      "physicsScale": 0.85
     },
     {
       "id": "leg_reindeer_R",
       "name": "Right Ground Reindeer",
       "nameZh": "右侧脚边小驯鹿",
       "group": "body",
-      "zIndex": 3,
+      "zIndex": 2,
       "pivot": [
         429,
         1312
@@ -143,7 +121,7 @@
       "name": "Left Ground Reindeer",
       "nameZh": "左侧脚边小驯鹿",
       "group": "body",
-      "zIndex": 4,
+      "zIndex": 3,
       "pivot": [
         629,
         1312
@@ -162,22 +140,67 @@
     },
     {
       "id": "arm_R",
-      "name": "Right Hand (Holding Bag)",
-      "nameZh": "右手（扶礼袋）",
+      "name": "Right Arm (Complete)",
+      "nameZh": "右臂（完整连肩）",
       "group": "body",
+      "zIndex": 4,
+      "pivot": [
+        366,
+        384
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "parts/arm_R.png",
+      "bounds": {
+        "x": 286,
+        "y": 275,
+        "w": 133,
+        "h": 210
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "waist_ribbon_bag",
+      "name": "Santa Gift Bag & Plush",
+      "nameZh": "圣诞红礼袋与驯鹿玩偶",
+      "group": "accessory",
       "zIndex": 5,
       "pivot": [
-        370,
-        337
+        404,
+        352
+      ],
+      "meshCols": 14,
+      "meshRows": 16,
+      "src": "parts/waist_ribbon_bag.png",
+      "bounds": {
+        "x": 168,
+        "y": 220,
+        "w": 360,
+        "h": 668
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.25
+    },
+    {
+      "id": "hand_R",
+      "name": "Right Hand (Bag Grip)",
+      "nameZh": "右手（扶礼袋前景）",
+      "group": "body",
+      "zIndex": 6,
+      "pivot": [
+        366,
+        384
       ],
       "meshCols": 8,
       "meshRows": 8,
-      "src": "parts/arm_R.png",
+      "src": "parts/hand_R.png",
       "bounds": {
-        "x": 322,
-        "y": 273,
-        "w": 107,
-        "h": 88
+        "x": 320,
+        "y": 275,
+        "w": 99,
+        "h": 85
       },
       "visible": true,
       "opacity": 1
@@ -187,19 +210,19 @@
       "name": "Left Arm (Holding Bell)",
       "nameZh": "左臂（持铃铛）",
       "group": "body",
-      "zIndex": 6,
+      "zIndex": 7,
       "pivot": [
         626,
-        410
+        416
       ],
       "meshCols": 10,
       "meshRows": 14,
       "src": "parts/arm_L.png",
       "bounds": {
-        "x": 592,
-        "y": 394,
-        "w": 191,
-        "h": 160
+        "x": 583,
+        "y": 395,
+        "w": 200,
+        "h": 159
       },
       "visible": true,
       "opacity": 1
@@ -209,7 +232,7 @@
       "name": "Hand-Held Golden Bell",
       "nameZh": "手持金色圣诞铃铛",
       "group": "accessory",
-      "zIndex": 7,
+      "zIndex": 8,
       "pivot": [
         736,
         420
@@ -232,7 +255,7 @@
       "name": "Knit Bodysuit, Stockings & Heels",
       "nameZh": "白色针织毛衣与白丝躯干",
       "group": "body",
-      "zIndex": 8,
+      "zIndex": 9,
       "pivot": [
         509,
         332
@@ -241,9 +264,9 @@
       "meshRows": 36,
       "src": "parts/body_inner.png",
       "bounds": {
-        "x": 343,
+        "x": 341,
         "y": 265,
-        "w": 420,
+        "w": 422,
         "h": 1172
       },
       "visible": true,
@@ -254,7 +277,7 @@
       "name": "Dynamic Neck Shadow",
       "nameZh": "颈部动态阴影",
       "group": "body",
-      "zIndex": 9,
+      "zIndex": 10,
       "pivot": [
         516,
         278
@@ -276,7 +299,7 @@
       "name": "Left Ear",
       "nameZh": "左耳（视差）",
       "group": "head",
-      "zIndex": 10,
+      "zIndex": 11,
       "pivot": [
         579,
         232
@@ -303,7 +326,7 @@
       "name": "Porcelain Bald Face Base",
       "nameZh": "无耳光头脸底与颈部",
       "group": "head",
-      "zIndex": 11,
+      "zIndex": 12,
       "pivot": [
         519.0,
         266.0
@@ -315,7 +338,7 @@
         "x": 467,
         "y": 129,
         "w": 125,
-        "h": 178
+        "h": 173
       },
       "visible": true,
       "opacity": 1
@@ -325,7 +348,7 @@
       "name": "Neck Ribbon & Gold Bell",
       "nameZh": "颈部绿丝带与金铃铛",
       "group": "accessory",
-      "zIndex": 12,
+      "zIndex": 13,
       "pivot": [
         516,
         308
@@ -341,14 +364,14 @@
       },
       "visible": true,
       "opacity": 1,
-      "physicsScale": 0.35
+      "physicsScale": 0.3
     },
     {
       "id": "nose",
       "name": "Nose Highlight",
       "nameZh": "鼻尖高光",
       "group": "face",
-      "zIndex": 13,
+      "zIndex": 14,
       "pivot": [
         506,
         217
@@ -370,7 +393,7 @@
       "name": "Mouth Cavity",
       "nameZh": "口腔内腔",
       "group": "face",
-      "zIndex": 14,
+      "zIndex": 15,
       "pivot": [
         509.5,
         244.9
@@ -392,7 +415,7 @@
       "name": "Tongue",
       "nameZh": "舌头",
       "group": "face",
-      "zIndex": 15,
+      "zIndex": 16,
       "pivot": [
         509.5,
         244.9
@@ -415,7 +438,7 @@
       "name": "Upper Teeth",
       "nameZh": "上排牙齿",
       "group": "face",
-      "zIndex": 16,
+      "zIndex": 17,
       "pivot": [
         509.5,
         244.9
@@ -438,7 +461,7 @@
       "name": "Open Mouth Lip Line",
       "nameZh": "张口唇线",
       "group": "face",
-      "zIndex": 17,
+      "zIndex": 18,
       "pivot": [
         509.5,
         244.9
@@ -460,7 +483,7 @@
       "name": "Closed Smiling Mouth",
       "nameZh": "闭口微笑",
       "group": "face",
-      "zIndex": 18,
+      "zIndex": 19,
       "pivot": [
         509.5,
         244.9
@@ -469,10 +492,10 @@
       "meshRows": 4,
       "src": "parts/mouth_closed.png",
       "bounds": {
-        "x": 498,
-        "y": 239,
-        "w": 24,
-        "h": 13
+        "x": 495,
+        "y": 240,
+        "w": 28,
+        "h": 12
       },
       "visible": true,
       "opacity": 1
@@ -482,7 +505,7 @@
       "name": "Right Eye Sclera",
       "nameZh": "右眼白",
       "group": "face",
-      "zIndex": 19,
+      "zIndex": 20,
       "pivot": [
         490.3,
         195.9
@@ -504,7 +527,7 @@
       "name": "Left Eye Sclera",
       "nameZh": "左眼白",
       "group": "face",
-      "zIndex": 20,
+      "zIndex": 21,
       "pivot": [
         551.4,
         208.5
@@ -526,7 +549,7 @@
       "name": "Right Sapphire Iris",
       "nameZh": "右蓝宝石虹膜",
       "group": "face",
-      "zIndex": 21,
+      "zIndex": 22,
       "pivot": [
         490.3,
         195.9
@@ -549,7 +572,7 @@
       "name": "Left Sapphire Iris",
       "nameZh": "左蓝宝石虹膜",
       "group": "face",
-      "zIndex": 22,
+      "zIndex": 23,
       "pivot": [
         551.4,
         208.5
@@ -572,7 +595,7 @@
       "name": "Right Eye Highlight",
       "nameZh": "右眼果冻高光",
       "group": "face",
-      "zIndex": 23,
+      "zIndex": 24,
       "pivot": [
         490.3,
         195.9
@@ -595,7 +618,7 @@
       "name": "Left Eye Highlight",
       "nameZh": "左眼果冻高光",
       "group": "face",
-      "zIndex": 24,
+      "zIndex": 25,
       "pivot": [
         551.4,
         208.5
@@ -618,7 +641,7 @@
       "name": "Right Lower Lashes",
       "nameZh": "右下睫毛",
       "group": "face",
-      "zIndex": 25,
+      "zIndex": 26,
       "pivot": [
         490.3,
         195.9
@@ -640,7 +663,7 @@
       "name": "Left Lower Lashes",
       "nameZh": "左下睫毛",
       "group": "face",
-      "zIndex": 26,
+      "zIndex": 27,
       "pivot": [
         551.4,
         208.5
@@ -662,7 +685,7 @@
       "name": "Right Upper Lashes",
       "nameZh": "右上睫毛",
       "group": "face",
-      "zIndex": 27,
+      "zIndex": 28,
       "pivot": [
         490.3,
         195.9
@@ -684,7 +707,7 @@
       "name": "Left Upper Lashes",
       "nameZh": "左上睫毛",
       "group": "face",
-      "zIndex": 28,
+      "zIndex": 29,
       "pivot": [
         551.4,
         208.5
@@ -706,7 +729,7 @@
       "name": "Right Eyelid Crease",
       "nameZh": "右双眼皮褶皱",
       "group": "face",
-      "zIndex": 29,
+      "zIndex": 30,
       "pivot": [
         490.3,
         195.9
@@ -728,7 +751,7 @@
       "name": "Left Eyelid Crease",
       "nameZh": "左双眼皮褶皱",
       "group": "face",
-      "zIndex": 30,
+      "zIndex": 31,
       "pivot": [
         551.4,
         208.5
@@ -750,7 +773,7 @@
       "name": "Right Closed Eye",
       "nameZh": "右微笑闭眼",
       "group": "face",
-      "zIndex": 31,
+      "zIndex": 32,
       "pivot": [
         490.3,
         195.9
@@ -772,7 +795,7 @@
       "name": "Left Closed Eye",
       "nameZh": "左微笑闭眼",
       "group": "face",
-      "zIndex": 32,
+      "zIndex": 33,
       "pivot": [
         551.4,
         208.5
@@ -794,7 +817,7 @@
       "name": "Right Eyebrow",
       "nameZh": "右眉毛",
       "group": "face",
-      "zIndex": 33,
+      "zIndex": 34,
       "pivot": [
         487,
         165
@@ -816,7 +839,7 @@
       "name": "Left Eyebrow",
       "nameZh": "左眉毛",
       "group": "face",
-      "zIndex": 34,
+      "zIndex": 35,
       "pivot": [
         562,
         182
@@ -838,83 +861,83 @@
       "name": "Right Side Hair",
       "nameZh": "右侧发（摆锤物理）",
       "group": "hair",
-      "zIndex": 35,
+      "zIndex": 36,
       "pivot": [
-        476,
-        197
+        480,
+        170
       ],
       "meshCols": 10,
       "meshRows": 14,
       "src": "parts/hair_side_R.png",
       "bounds": {
         "x": 410,
-        "y": 191,
+        "y": 161,
         "w": 84,
-        "h": 163
+        "h": 193
       },
       "visible": true,
       "opacity": 1,
-      "physicsScale": 1.0
+      "physicsScale": 0.85
     },
     {
       "id": "hair_side_L",
       "name": "Left Side Hair",
       "nameZh": "左侧发（摆锤物理）",
       "group": "hair",
-      "zIndex": 36,
+      "zIndex": 37,
       "pivot": [
-        559,
-        204
+        552,
+        174
       ],
       "meshCols": 10,
       "meshRows": 14,
       "src": "parts/hair_side_L.png",
       "bounds": {
-        "x": 540,
-        "y": 199,
-        "w": 123,
-        "h": 209
+        "x": 521,
+        "y": 167,
+        "w": 142,
+        "h": 241
       },
       "visible": true,
       "opacity": 1,
-      "physicsScale": 1.0
+      "physicsScale": 0.85
     },
     {
       "id": "hair_bangs",
       "name": "Front Bangs & Crown",
       "nameZh": "前发刘海与发顶",
       "group": "hair",
-      "zIndex": 37,
+      "zIndex": 38,
       "pivot": [
-        532,
-        147
+        519.0,
+        266.0
       ],
       "meshCols": 14,
       "meshRows": 12,
       "src": "parts/hair_bangs.png",
       "bounds": {
-        "x": 439,
+        "x": 432,
         "y": 80,
-        "w": 204,
+        "w": 211,
         "h": 215
       },
       "visible": true,
       "opacity": 1,
-      "physicsScale": 0.9
+      "physicsScale": 0.75
     },
     {
-      "id": "headdress_santa",
+      "id": "prop_hat_santa",
       "name": "Santa Hat & Reindeer Antlers",
       "nameZh": "圣诞驯鹿角绒帽",
       "group": "accessory",
-      "zIndex": 38,
+      "zIndex": 39,
       "pivot": [
-        556,
-        117
+        519.0,
+        266.0
       ],
       "meshCols": 14,
       "meshRows": 12,
-      "src": "parts/headdress_santa.png",
+      "src": "parts/prop_hat_santa.png",
       "bounds": {
         "x": 467,
         "y": 22,
@@ -923,7 +946,8 @@
       },
       "visible": true,
       "opacity": 1,
-      "physicsScale": 0.55
+      "attach": "head",
+      "physicsScale": 0.0
     }
   ]
 }
